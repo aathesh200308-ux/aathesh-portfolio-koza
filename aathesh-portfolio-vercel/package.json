@@ -1,0 +1,10 @@
+{
+  "name": "aathesh-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KOZA DESIGN'S portfolio website for Aathesh.",
+  "scripts": {
+    "start": "echo Open index.html in a browser",
+    "build": "echo Static site ready"
+  }
+}
